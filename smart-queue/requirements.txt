@@ -1,0 +1,3 @@
+# Local use: no external packages required.
+# Production WSGI server (Linux):
+gunicorn>=23,<26
